@@ -1,0 +1,16 @@
+# BehavioralCapacitor10µ,Node3,Node4,Resistor.67,Resistor121,Resistor365,SubCircuitElementLT1083,VoltageSourcePWL(0 0 1 10) Rser=0.1,ground,
+0 0 0 0 1 0 0 0 0
+0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 1 0 0
+0 0 0 1 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

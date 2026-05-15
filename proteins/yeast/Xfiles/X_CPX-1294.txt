@@ -1,0 +1,3 @@
+# RPM2,mt-p rna yeast,
+0 1
+1 0

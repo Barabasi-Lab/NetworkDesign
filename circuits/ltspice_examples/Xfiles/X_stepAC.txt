@@ -1,0 +1,18 @@
+# BehavioralCapacitor420p,BehavioralCapacitor{C},BehavioralInductor1µ,CurrentSource0 AC 5m,Node4,Node5,Resistor300,ground,
+0 0 1 0 0 0 0 0
+1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0
+1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 1 0
+0 0 0 1 0 0 0 0
+0 0 0 0 0 0 1 0
+0 0 0 0 1 0 0 0
+0 0 0 0 0 1 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

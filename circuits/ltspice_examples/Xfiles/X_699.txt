@@ -1,0 +1,22 @@
+# BehavioralCapacitor22µ,Node1,Node2,Node4,Resistor10K,SubCircuitElementLT1086-5,SubCircuitElementLTC699,VoltageSourcePULSE(0 2 0 1u 1u 20m 40m 6) Rser=0.1,VoltageSourcePULSE(0 2 0.4 1u 1u 20m 40m) Rser=0.1,VoltageSourcePWL(0 0 200u 9) Rser=10m,ground,
+1 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

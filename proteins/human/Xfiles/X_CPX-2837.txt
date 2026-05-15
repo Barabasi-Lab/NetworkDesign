@@ -1,0 +1,7 @@
+# CIAO1,CIAO2B,CIAO3,MMS19,tetra-mu3-sulfido-tetrairon,
+1 0 0 0 0
+0 1 0 0 0
+0 0 0 0 1
+0 0 1 0 0
+0 0 0 1 0
+0 0 0 0 1

@@ -1,0 +1,18 @@
+# BehavioralCapacitor220p,CurrentSourcePULSE(0 15 0.2 .05 .05 .1 .25),Node2,Node3,Resistor3m,SubCircuitElementLT6100,VoltageSource25,VoltageSource3,ground,
+0 0 0 0 0 1 0 0 0
+0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 0 1 0
+1 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

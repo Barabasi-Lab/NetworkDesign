@@ -1,0 +1,11 @@
+# BehavioralCapacitor1µ,Node1,Node2,Node3,SubCircuitElementLT1118-2.85,VoltageSource5,ground,
+0 0 0 0 0 1 0
+1 0 0 0 0 0 0
+0 0 0 0 1 0 0
+0 0 0 1 0 0 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

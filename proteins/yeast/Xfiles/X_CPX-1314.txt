@@ -1,0 +1,4 @@
+# BI4,NAM2,bi4_intron_yeast_mrna,
+1 0 0
+0 0 1
+0 1 0

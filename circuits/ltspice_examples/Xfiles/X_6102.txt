@@ -1,0 +1,15 @@
+# CurrentSourceSINE(1 1 10),Node2,Node3,Node4,Resistor1m,Resistor20,Resistor4.99K,SubCircuitElementLTC6102,VoltageSource50,ground,
+0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 1 0 0 0
+1 0 0 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1

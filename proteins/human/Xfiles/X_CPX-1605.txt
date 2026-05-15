@@ -1,0 +1,8 @@
+# CBLL1,METTL14,METTL3,VIRMA,WTAP,ZC3H13,s-adenosyl-l-methioninate,
+0 1 0 0 0 0 0
+0 0 1 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 1 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 0 1 0
+0 0 0 0 1 0 0

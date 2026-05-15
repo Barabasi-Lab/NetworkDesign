@@ -1,0 +1,17 @@
+# BehavioralSourcev=.5+2.5*Random(time/50n),Node1,Node2,Node3,SubCircuitElementLTC6752-2,VoltageSource2.7,VoltageSource5,VoltageSourceSINE(0 100m 200Meg 0 0 90),ground,
+0 0 0 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 0
+0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 1 0
+1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

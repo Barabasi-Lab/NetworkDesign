@@ -1,0 +1,21 @@
+# BehavioralSourcei=V(cap),BehavioralSourcei=max(0..({Cjo}/(1-{Fc})**{1+m})*({1-Fc*(1+m)}-{m/Vj}*V(bias))),BehavioralSourcei={Cjo}/(1+max(V(bias).-.5*{Vj})/{Vj})**{m},DiodeDX,Node1,Node3,Resistor100,SubCircuitElementcurrent=1m,VoltageSourcepwl(0 -10 1m 10),ground,
+0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1 0 0
+0 1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 1 0 0 0 0
+0 0 0 0 1 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1

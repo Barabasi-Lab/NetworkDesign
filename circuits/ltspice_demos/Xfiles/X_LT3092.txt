@@ -1,0 +1,14 @@
+# Node1,Node2,Node3,Resistor2,Resistor40K,Resistor50,SubCircuitElementLT3092,VoltageSource36,ground,
+0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 1 0
+0 0 0 0 0 1 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

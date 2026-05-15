@@ -1,0 +1,15 @@
+# BehavioralCapacitor200p,Node1,Node2,Node3,Resistor1T,SubCircuitElementAD5535Bopamp,VoltageSource200,VoltageSourcePWL(0 0 1m 0 +10n 4 +1m 4 +10n 1 +1m 1 +1m 0 +1m 5 9m 5 +10n 0 9.1m 0 +0.5m 2.5),ground,
+0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

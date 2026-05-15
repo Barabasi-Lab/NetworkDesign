@@ -1,0 +1,10 @@
+# Node2,Resistor1.,VoltageControlledCurrentSourceLaplace=1/sqrt(1+1u*s)/(1+5n*s)**2,VoltageSourcePULSE(0 1 0 1n 1n 5u 10u) AC 1,ground,
+0 0 0 1 0
+0 0 1 0 0
+0 1 0 0 0
+1 0 0 0 0
+1 0 0 0 0
+0 0 0 0 1
+0 0 0 0 1
+0 0 0 0 1
+0 0 0 0 1

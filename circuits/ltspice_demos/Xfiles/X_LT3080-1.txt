@@ -1,0 +1,18 @@
+# BehavioralCapacitor10µ,BehavioralCapacitor1µ,Node1,Node3,Node4,Node6,Resistor2.5,Resistor250K,SubCircuitElementLT3080-1,VoltageSource7,ground,
+0 0 0 0 0 0 0 1 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

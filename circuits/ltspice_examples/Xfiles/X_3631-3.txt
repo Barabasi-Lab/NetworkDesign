@@ -1,0 +1,16 @@
+# BehavioralCapacitor10µ,BehavioralInductor100µ,Node1,Node2,Node3,Node4,Resistor33,SubCircuitElementLTC3631-3.3,VoltageSource36,ground,
+0 0 0 0 0 0 0 0 1 0
+0 1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1

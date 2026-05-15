@@ -1,0 +1,9 @@
+# SPTLC1,SPTLC3,SPTSSB,pyridoxal 5'-phosphate(2-),
+1 0 0 0
+0 1 0 0
+0 0 1 0
+0 0 0 1
+0 0 0 1
+1 0 0 0
+0 1 0 0
+0 0 1 0

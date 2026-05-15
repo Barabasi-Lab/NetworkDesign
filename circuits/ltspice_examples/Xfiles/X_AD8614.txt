@@ -1,0 +1,18 @@
+# BehavioralCapacitor10µ,BehavioralCapacitor47n,Node2,Node4,Resistor5,SubCircuitElementAD8614,VoltageSource-5,VoltageSource5,VoltageSourceSINE(0 1 10K),ground,
+0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 1 0 0 0 0
+0 1 0 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1

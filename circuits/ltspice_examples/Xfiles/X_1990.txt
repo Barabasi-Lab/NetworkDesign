@@ -1,0 +1,16 @@
+# Node1,Node2,SubCircuitElementLT1990,VoltageSource-5,VoltageSource5,VoltageSourceSINE(0 1 10K),ground,
+0 0 1 0 0 0 0
+0 0 0 0 0 1 0
+0 0 0 0 1 0 0
+0 0 0 1 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

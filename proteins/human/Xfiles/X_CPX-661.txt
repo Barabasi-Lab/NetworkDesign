@@ -1,0 +1,3 @@
+# GMNN,MCIDAS,
+1 0
+0 1

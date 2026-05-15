@@ -1,0 +1,5 @@
+# POL3,POL31,POL32,tetra-mu3-sulfido-tetrairon,
+1 0 0 0
+0 1 0 0
+0 0 1 0
+0 0 0 1

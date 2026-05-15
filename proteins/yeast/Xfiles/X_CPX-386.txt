@@ -1,0 +1,7 @@
+# DRE2,TAH18,fad(3-),fe2s2 iron-sulfur cluster,fmn(3-),tetra-mu3-sulfido-tetrairon,
+0 0 1 0 0 0
+0 0 0 0 1 0
+0 0 0 1 0 0
+0 0 0 0 0 1
+1 0 0 0 0 0
+0 1 0 0 0 0

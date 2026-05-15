@@ -1,0 +1,20 @@
+# BehavioralCapacitor0.1µ,Node1,Node2,Node3,Resistor499,SubCircuitElementLT6350,VoltageSource-5,VoltageSource2,VoltageSource5,VoltageSourceSINE(2 2 100K),ground,
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

@@ -1,0 +1,17 @@
+# BehavioralCapacitor4.7µ,BehavioralInductor4.7µ,Node2,Node3,Node4,Resistor1Meg,Resistor20,Resistor604K,SubCircuitElementLTC3427,VoltageSource2,ground,
+0 0 0 0 0 0 0 0 1 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 1 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

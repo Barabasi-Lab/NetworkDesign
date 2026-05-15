@@ -1,0 +1,16 @@
+# BehavioralCapacitor10µ,BehavioralInductor10µ,Node1,Node2,Node3,Resistor20,SubCircuitElementVout=3,VoltageSource3.6,ground,
+0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1 0
+1 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 1 0 0
+0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 0 0 1 0 0 0 0
+0 0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

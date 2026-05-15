@@ -1,0 +1,17 @@
+# BehavioralCapacitor39p,Node2,Node3,Resistor10K,SubCircuitElementLTC5532,VoltageSource3.6,VoltageSourceSINE(0 {V} 1G) Rser=50,ground,
+0 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0
+1 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0
+0 0 0 1 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

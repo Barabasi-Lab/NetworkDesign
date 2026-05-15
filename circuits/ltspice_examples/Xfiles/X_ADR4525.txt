@@ -1,0 +1,17 @@
+# BehavioralCapacitor0.1µ,BehavioralCapacitor1µ,Node1,Node2,Node3,SubCircuitElementADR4525,VoltageSource5,VoltageSourcePULSE(0 1 100u 10n 10n 200u 10m),VoltageSourcePULSE(0 1 600u 10n 10n 200u 10m),ground,
+0 0 0 0 0 0 1 0 0 0
+0 1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 0 0
+0 0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1

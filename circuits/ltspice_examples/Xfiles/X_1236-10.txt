@@ -1,0 +1,9 @@
+# Node1,Node2,Resistor1K,SubCircuitElementLT1236-10,VoltageSourcepwl(0 0 1u 12),ground,
+0 0 0 0 1 0
+0 0 0 1 0 0
+0 0 1 0 0 0
+0 1 0 0 0 0
+1 0 0 0 0 0
+0 1 0 0 0 0
+0 0 0 0 0 1
+0 0 0 0 0 1

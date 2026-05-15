@@ -1,0 +1,18 @@
+# BehavioralCapacitor1000p,Node2,Resistor1K,SubCircuitElementLTC1696,VoltageSource12,VoltageSourcePWL(0 0 1m 1 2m 0 3m 1),VoltageSourcePWL(0 0 2m 1),ground,
+0 0 0 1 0 0 0 0
+0 0 0 0 1 0 0 0
+1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

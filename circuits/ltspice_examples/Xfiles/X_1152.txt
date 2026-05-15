@@ -1,0 +1,15 @@
+# Node1,Node2,SubCircuitElementLTC1152,VoltageSource-5,VoltageSource5,VoltageSourceSINE(0 5 1K),ground,
+0 0 0 0 1 0 0
+0 0 0 1 0 0 0
+0 0 0 0 0 1 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

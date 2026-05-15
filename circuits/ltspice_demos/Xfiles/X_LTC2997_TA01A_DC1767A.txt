@@ -1,0 +1,14 @@
+# BehavioralCapacitor470p,BipolarJunctionTransistor0,Node1,Node2,Node3,Node4,Resistor10K,SubCircuitElementLTC2997,VoltageSource3.3,ground,
+0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 0 1 0
+1 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0
+0 0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1

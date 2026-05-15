@@ -1,0 +1,7 @@
+# Node1,Node2,SubCircuitElementLT1021-7,VoltageSource12,ground,
+0 0 1 0 0
+0 0 0 1 0
+0 1 0 0 0
+1 0 0 0 0
+0 0 0 0 1
+0 0 0 0 1

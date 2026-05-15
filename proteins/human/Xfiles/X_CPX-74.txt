@@ -1,0 +1,6 @@
+# BECN1,PIK3C3,PIK3R4,UVRAG,manganese(2+),
+0 0 0 0 1
+0 1 0 0 0
+0 0 1 0 0
+1 0 0 0 0
+0 0 0 1 0

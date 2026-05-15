@@ -1,0 +1,3 @@
+# CASTOR1,CASTOR2,
+1 0
+0 1

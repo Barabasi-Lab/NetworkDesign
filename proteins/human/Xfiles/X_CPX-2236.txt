@@ -1,0 +1,12 @@
+# MOB4,PPP2CA,PPP2R1A,STRIP1,STRN3,manganese(2+),myo-inositol hexakisphosphate,
+0 1 0 0 0 0 0
+0 0 1 0 0 0 0
+0 0 0 0 1 0 0
+0 0 0 0 1 0 0
+0 0 0 0 1 0 0
+0 0 0 0 1 0 0
+0 0 0 1 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 0 1 0
+0 0 0 0 0 1 0
+0 0 0 0 0 0 1

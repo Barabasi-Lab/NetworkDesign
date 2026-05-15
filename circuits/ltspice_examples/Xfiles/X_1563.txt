@@ -1,0 +1,11 @@
+# Node2,Node4,Resistor100K,Resistor10K,SubCircuitElementTowTom2,VoltageSourceAC 1,ground,
+0 0 0 1 0 0 0
+0 0 1 0 0 0 0
+0 0 1 0 0 0 0
+0 0 0 0 0 1 0
+0 0 0 0 1 0 0
+1 0 0 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 0 0 1

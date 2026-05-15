@@ -1,0 +1,6 @@
+# Pola1,Pola2,Prim1,Prim2,tetra-mu3-sulfido-tetrairon,
+1 0 0 0 0
+0 0 0 1 0
+0 1 0 0 0
+0 0 1 0 0
+0 0 0 0 1

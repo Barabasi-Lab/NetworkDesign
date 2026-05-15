@@ -1,0 +1,14 @@
+# BehavioralCapacitor2.2µ,Node1,Node3,Resistor100,SubCircuitElementLT3020-1.2,VoltageSourcePWL(0 0 1 10),ground,
+0 0 0 0 0 1 0
+0 0 0 1 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 1 0 0
+0 0 1 0 0 0 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

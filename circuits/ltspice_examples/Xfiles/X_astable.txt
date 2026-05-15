@@ -1,0 +1,18 @@
+# BehavioralCapacitor.01µ,BipolarJunctionTransistor0,Node3,Node4,Resistor100K,Resistor101K,Resistor2K,VoltageSource5,ground,
+0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 0
+0 0 0 0 1 0 0 0 0
+1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1 0
+0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

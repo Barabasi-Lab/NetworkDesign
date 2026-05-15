@@ -1,0 +1,8 @@
+# Node2,Resistor24K,SubCircuitElementLT1004-2.5,VoltageSourcePULSE(0 5 100u 10n 10n 500u 1),ground,
+0 1 0 0 0
+0 0 0 1 0
+0 0 1 0 0
+1 0 0 0 0
+1 0 0 0 0
+0 0 0 0 1
+0 0 0 0 1

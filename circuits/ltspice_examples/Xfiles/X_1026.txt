@@ -1,0 +1,18 @@
+# BehavioralCapacitor1µ,Node2,SubCircuitElementLT1026,VoltageSource{V},ground,
+0 0 1 0 0
+1 0 0 0 0
+1 0 0 0 0
+1 0 0 0 0
+1 0 0 0 0
+0 0 0 1 0
+0 1 0 0 0
+0 1 0 0 0
+0 1 0 0 0
+0 1 0 0 0
+0 1 0 0 0
+0 1 0 0 0
+0 1 0 0 0
+0 0 0 0 1
+0 0 0 0 1
+0 0 0 0 1
+0 0 0 0 1

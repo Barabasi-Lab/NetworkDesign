@@ -1,0 +1,7 @@
+# BUD32,CGI121,GON7,KAE1,PCC1,divalent metal cation,
+0 0 0 1 0 0
+1 0 0 0 0 0
+0 0 0 0 1 0
+0 1 0 0 0 0
+0 0 1 0 0 0
+0 0 0 0 0 1

@@ -1,0 +1,5 @@
+# ALKBH8,TRMT112,iron2plus,s-adenosyl-l-methionine zwitterion,
+1 0 0 0
+0 1 0 0
+0 0 0 1
+0 0 1 0

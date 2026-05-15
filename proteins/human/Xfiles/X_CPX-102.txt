@@ -1,0 +1,4 @@
+# DAPK1,calcium(2+),calm_human,
+0 1 0
+1 0 0
+0 0 1

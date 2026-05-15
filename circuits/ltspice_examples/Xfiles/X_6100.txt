@@ -1,0 +1,16 @@
+# CurrentSourcePULSE(.9 1 100n 1u 1u .5m 1m),Node1,Node2,Node3,Resistor0.01,SubCircuitElementLT6100,VoltageSource48,VoltageSource5,ground,
+0 0 0 0 0 0 1 0 0
+1 0 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 1 0
+0 0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

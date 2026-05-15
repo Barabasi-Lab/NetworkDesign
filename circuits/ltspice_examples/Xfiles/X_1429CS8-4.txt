@@ -1,0 +1,20 @@
+# BehavioralCapacitor.1µ,BehavioralCapacitor3.3µ,Node1,Node2,Node3,Resistor100,Resistor3.3K,SubCircuitElementLTC1429CS8-4,VoltageSource5,VoltageSourcePULSE(0 5 0 0 0 .25u .5u),ground,
+0 0 0 0 0 0 0 0 1 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 0 1 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

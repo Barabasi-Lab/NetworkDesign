@@ -1,0 +1,16 @@
+# BehavioralCapacitor100µ,BehavioralCapacitor1µ,Node1,Node2,Node3,Resistor100,SubCircuitElementLTC1514-5,VoltageSource3,ground,
+0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1 0
+1 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 1 0 0
+0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 0 0 1 0 0 0 0
+0 0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

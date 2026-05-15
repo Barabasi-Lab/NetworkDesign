@@ -1,0 +1,4 @@
+# Node1,VoltageSourcewavefile=.\ring.wav chan=0,ground,
+0 1 0
+1 0 0
+0 0 1

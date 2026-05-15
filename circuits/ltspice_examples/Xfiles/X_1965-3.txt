@@ -1,0 +1,11 @@
+# BehavioralCapacitor10µ,Node3,Node4,Resistor3.3,SubCircuitElementR=20.52K,VoltageSourcepwl(0 0 1 5),ground,
+1 0 0 0 0 0 0
+0 0 0 0 0 1 0
+0 0 0 1 0 0 0
+0 0 0 0 1 0 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

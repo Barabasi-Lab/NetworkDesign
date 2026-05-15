@@ -1,0 +1,4 @@
+# PRKAA1,PRKAB2,PRKAG1,
+1 0 0
+0 1 0
+0 0 1

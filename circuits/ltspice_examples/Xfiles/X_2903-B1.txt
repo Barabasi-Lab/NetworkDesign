@@ -1,0 +1,17 @@
+# Node2,Node3,Resistor10K,SubCircuitElementLTC2903-B1,VoltageSourcePULSE(0 1.8 0 1.8),VoltageSourcePULSE(0 2.5 0 2.5),VoltageSourcePULSE(0 3.3 0 3.3),VoltageSourcePULSE(0 5 0 5),ground,
+0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 0
+0 0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

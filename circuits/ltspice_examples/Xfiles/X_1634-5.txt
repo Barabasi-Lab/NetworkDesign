@@ -1,0 +1,8 @@
+# Node2,Resistor500K,SubCircuitElementLT1634-5,VoltageSource10,ground,
+0 0 0 1 0
+0 1 0 0 0
+0 0 1 0 0
+1 0 0 0 0
+1 0 0 0 0
+0 0 0 0 1
+0 0 0 0 1

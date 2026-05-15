@@ -1,0 +1,16 @@
+# BehavioralCapacitor10µ,BehavioralCapacitor200µ,Node1,Node2,Node3,Node4,Resistor.9,Resistor18.2K,SubCircuitElementLT3083,VoltageSourcePWL(1u 0 1.1u 4.5) Rser=5m,ground,
+0 0 0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 1 0 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

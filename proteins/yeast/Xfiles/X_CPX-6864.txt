@@ -1,0 +1,5 @@
+# BOL2,GRX3,di-mu-sulfido-diiron(2+),glutathione,
+1 0 0 0
+0 1 0 0
+0 0 0 1
+0 0 1 0

@@ -1,0 +1,10 @@
+# Node1,Node2,Resistor1K,VoltageSourcePULSE(-3 3 0 .5m .5m 0 1m),VoltageSourceSIN(0 5 10K),XSpiceElement0,ground,
+0 0 1 0 0 0 0
+0 0 0 0 0 1 0
+0 0 0 0 1 0 0
+0 0 0 1 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+0 1 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

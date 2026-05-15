@@ -1,0 +1,12 @@
+# Node1,Node2,Node3,SubCircuitElementLTC1541,VoltageSource5,VoltageSourcesine(1.2 1 1K),ground,
+0 0 0 0 1 0 0
+0 0 0 1 0 0 0
+0 0 0 0 0 1 0
+0 1 0 0 0 0 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

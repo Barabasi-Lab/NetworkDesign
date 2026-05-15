@@ -1,0 +1,19 @@
+# BehavioralCapacitor22µ,BehavioralCapacitor4.7µ,Node1,Node2,Node3,Resistor32,Resistor6.19K,SubCircuitElementLTM8047,VoltageSource10,ground,
+0 0 0 0 0 0 0 0 1 0
+0 1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0
+1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1

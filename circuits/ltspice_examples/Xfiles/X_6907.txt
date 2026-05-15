@@ -1,0 +1,12 @@
+# Node1,Node2,Resistor50K,SubCircuitElementLTC6907,VoltageSource3.2,ground,
+0 0 0 0 1 0
+0 0 1 0 0 0
+0 0 0 1 0 0
+0 1 0 0 0 0
+0 1 0 0 0 0
+1 0 0 0 0 0
+1 0 0 0 0 0
+0 0 0 0 0 1
+0 0 0 0 0 1
+0 0 0 0 0 1
+0 0 0 0 0 1

@@ -1,0 +1,13 @@
+# Node1,Node2,SubCircuitElementLTC6905-80,VoltageSource3,VoltageSourcePULSE(0 3 100n 10n 10n 200n 300n),VoltageSourcePWL(0 3 .35u 3 +10n 1.5 .65u 1.5 +10n 0),ground,
+0 0 0 1 0 0 0
+0 0 0 0 1 0 0
+0 0 0 0 0 1 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

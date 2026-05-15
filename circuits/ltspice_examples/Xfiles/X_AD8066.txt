@@ -1,0 +1,21 @@
+# BehavioralCapacitor2.2p,Node2,Node4,Resistor1K,Resistor249,Resistor499,SubCircuitElementAD8066,VoltageSource-12,VoltageSource12,VoltageSourceSINE(0 1 10Meg) Rser=50,ground,
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

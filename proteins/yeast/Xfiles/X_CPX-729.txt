@@ -1,0 +1,7 @@
+# NOP1,NOP56,NOP58,SNU13,c/d box small nucleolar rnas,s-adenosyl-l-methioninate,
+0 1 0 0 0 0
+0 0 1 0 0 0
+1 0 0 0 0 0
+0 0 0 1 0 0
+0 0 0 0 0 1
+0 0 0 0 1 0

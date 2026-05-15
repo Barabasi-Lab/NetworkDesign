@@ -1,0 +1,20 @@
+# BehavioralCapacitor22p,Node2,Node3,Node4,Resistor10K,Resistor1Meg,SubCircuitElementLT1366,VoltageSource-5,VoltageSource5,VoltageSourceSINE(0 1 100),ground,
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 0 1 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

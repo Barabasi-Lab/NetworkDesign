@@ -1,0 +1,14 @@
+# BehavioralCapacitor4.7µ,BehavioralInductor4.7µ,Node1,Node2,Node3,Node4,Resistor20,SubCircuitElementtop=484K,VoltageSource5,ground,
+0 0 0 0 0 0 0 0 1 0
+0 1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0
+1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1

@@ -1,0 +1,6 @@
+# DPB2,DPB3,DPB4,POL2,tetra-mu3-sulfido-tetrairon,
+0 0 0 1 0
+0 1 0 0 0
+1 0 0 0 0
+0 0 1 0 0
+0 0 0 0 1

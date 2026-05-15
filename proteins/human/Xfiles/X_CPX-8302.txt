@@ -1,0 +1,9 @@
+# ABCB10,ABCB7,FECH,di-mu-sulfido-diiron,
+1 0 0 0
+0 1 0 0
+0 0 1 0
+0 1 0 0
+0 0 1 0
+1 0 0 0
+0 0 0 1
+0 0 0 1

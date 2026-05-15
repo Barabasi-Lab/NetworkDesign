@@ -1,0 +1,17 @@
+# Node1,Node2,Resistor1K,SubCircuitElementLT1920,VoltageSource-5,VoltageSource5,VoltageSourceSINE(0 10m 1K),ground,
+0 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0
+0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 0 0 1 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

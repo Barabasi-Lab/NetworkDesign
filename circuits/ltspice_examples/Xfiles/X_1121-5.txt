@@ -1,0 +1,16 @@
+# BehavioralCapacitor1µ,Node1,Node2,Node3,Resistor100,SubCircuitElementLT1121-5,VoltageSourcePWL(0 0 1 10),ground,
+0 0 0 0 0 0 1 0
+0 0 0 0 1 0 0 0
+1 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0
+0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

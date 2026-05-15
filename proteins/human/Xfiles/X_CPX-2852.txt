@@ -1,0 +1,4 @@
+# THUMPD2,TRMT112,s-adenosyl-l-methionine zwitterion,
+0 1 0
+1 0 0
+0 0 1

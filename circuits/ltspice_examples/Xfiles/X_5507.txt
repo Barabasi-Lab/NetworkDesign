@@ -1,0 +1,19 @@
+# BehavioralCapacitor28p,BehavioralCapacitor5p,BehavioralSourcev=V(rf)*(1+sin(2*pi*50K*time)),Node1,Node2,Node4,Resistor50,SubCircuitElementLTC5507,VoltageSource3.3,VoltageSourceSINE(0 .1 100Meg),ground,
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

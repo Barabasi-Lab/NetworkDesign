@@ -1,0 +1,4 @@
+# ISCA1,ISCA2,tetra-mu3-sulfido-tetrairon,
+1 0 0
+0 1 0
+0 0 1

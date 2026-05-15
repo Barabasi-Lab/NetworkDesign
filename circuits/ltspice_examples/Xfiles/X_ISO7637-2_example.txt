@@ -1,0 +1,7 @@
+# Node1,SubCircuitElementPulse1_12V,SubCircuitElementPulse1_24V,ground,
+0 0 1 0
+0 1 0 0
+1 0 0 0
+1 0 0 0
+0 0 0 1
+0 0 0 1

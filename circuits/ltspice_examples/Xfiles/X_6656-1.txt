@@ -1,0 +1,9 @@
+# BehavioralCapacitor1µ,Node2,SubCircuitElementLT6656-1.25,VoltageSourcePWL(0 0 1m 0 +100n 1.75),ground,
+1 0 0 0 0
+0 0 0 1 0
+0 0 1 0 0
+0 1 0 0 0
+0 1 0 0 0
+0 0 0 0 1
+0 0 0 0 1
+0 0 0 0 1

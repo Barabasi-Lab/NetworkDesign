@@ -1,0 +1,17 @@
+# Node1,Node2,SubCircuitElementLT1995,VoltageSource+15,VoltageSource-15,VoltageSourcePULSE(-1 1 0 1n 1n .5u 1u),ground,
+0 0 1 0 0 0 0
+0 0 0 1 0 0 0
+0 0 0 0 1 0 0
+0 0 0 0 0 1 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 1 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

@@ -1,0 +1,18 @@
+# BehavioralCapacitor10p,Node2,SubCircuitElementLTC1992-5,VoltageSource0,VoltageSource2.7,VoltageSourceSINE(0 0.4 10K),ground,
+0 0 0 0 1 0 0
+0 0 0 1 0 0 0
+0 0 0 0 0 1 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

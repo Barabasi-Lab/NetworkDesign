@@ -1,0 +1,4 @@
+# MTERF4,NSUN4,s-adenosyl-l-methionine,
+0 1 0
+1 0 0
+0 0 1

@@ -1,0 +1,17 @@
+# BehavioralCapacitor.05µ,Node2,Node3,Node4,Resistor10,Resistor100K,SubCircuitElementRH27C,VoltageSource-15,VoltageSource15,VoltageSourcePULSE(0 100u 0 100n 100n 40m 80m),ground,
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 0 1 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

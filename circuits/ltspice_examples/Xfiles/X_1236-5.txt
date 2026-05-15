@@ -1,0 +1,7 @@
+# Node1,Node2,SubCircuitElementLT1236-5,VoltageSourcepwl(0 0 1u 12),ground,
+0 0 0 1 0
+0 0 1 0 0
+0 1 0 0 0
+1 0 0 0 0
+0 0 0 0 1
+0 0 0 0 1

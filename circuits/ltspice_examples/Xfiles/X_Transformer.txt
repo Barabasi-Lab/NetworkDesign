@@ -1,0 +1,12 @@
+# BehavioralInductor100µ,BehavioralInductor900µ,CoupledInductorL1 L2 1,Node1,Node2,Resistor10,VoltageSourcePULSE(0 1 0 10n 10n 5u 10u),ground,
+1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 1 0
+0 0 0 0 0 1 0 0
+0 0 1 0 0 0 0 0
+0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0
+0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

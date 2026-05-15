@@ -1,0 +1,7 @@
+# Node1,SubCircuitElement4-6-3_12V_StartingProfile,SubCircuitElement4-6-3_24V_StartingProfile,ground,
+0 1 0 0
+0 0 1 0
+1 0 0 0
+1 0 0 0
+0 0 0 1
+0 0 0 1

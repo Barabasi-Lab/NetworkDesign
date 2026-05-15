@@ -1,0 +1,16 @@
+# BehavioralCapacitor5p,Node2,Node4,Resistor1K,SubCircuitElementLTC6241,VoltageSource-5,VoltageSource5,VoltageSourcePULSE(-1 1 0 1n 1n 100u 200u),ground,
+0 0 0 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 1 0
+0 0 0 0 1 0 0 0 0
+0 0 0 1 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

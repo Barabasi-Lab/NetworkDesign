@@ -1,0 +1,11 @@
+# BehavioralCapacitor1µ,Node2,Node3,Resistor250,SubCircuitElementADR225,VoltageSourcePWL(0 0 1 5),ground,
+0 0 0 0 0 1 0
+0 0 0 0 1 0 0
+1 0 0 0 0 0 0
+0 0 0 1 0 0 0
+0 1 0 0 0 0 0
+0 0 1 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

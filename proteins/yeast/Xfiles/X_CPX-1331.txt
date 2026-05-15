@@ -1,0 +1,7 @@
+# BI3,MRS1,bi3_intron_yeast_mrna,
+0 0 1
+1 0 0
+0 1 0
+0 1 0
+0 1 0
+0 1 0

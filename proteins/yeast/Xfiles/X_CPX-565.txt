@@ -1,0 +1,10 @@
+# SDH1,SDH2,SDH3,SDH4,fad,fe2s2 iron-sulfur cluster,heme,tetra-mu3-sulfido-tetrairon,tri-mu-sulfido-mu3-sulfido-triiron,
+1 0 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1 0

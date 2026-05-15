@@ -1,0 +1,17 @@
+# BehavioralCapacitor1000p,Node2,Resistor100K,SubCircuitElementLT1008,VoltageSource-15,VoltageSource15,VoltageSourceSINE(0 1 1K),ground,
+0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0
+0 0 0 0 0 0 1 0
+0 0 0 1 0 0 0 0
+1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

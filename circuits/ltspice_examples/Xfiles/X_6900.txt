@@ -1,0 +1,10 @@
+# Node1,Node2,Node3,Resistor20K,SubCircuitElementLTC6900,VoltageSource3,ground,
+0 0 0 0 1 0 0
+0 0 0 1 0 0 0
+0 0 0 0 0 1 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

@@ -1,0 +1,18 @@
+# BehavioralCapacitor.1µ,Node3,Node4,Resistor10K,Resistor220K,Resistor2K,Resistor88.5K,SubCircuitElementLT6703-3,VoltageSource5,VoltageSourcePULSE(20 0 0.1 0.4 0.4 0.4 1.6),ground,
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 1 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

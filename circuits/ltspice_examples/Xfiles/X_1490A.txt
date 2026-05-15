@@ -1,0 +1,16 @@
+# BehavioralCapacitor.1µ,Node3,Node4,Resistor100K,Resistor50K,Resistor59K,SubCircuitElementLT1490A,VoltageSource5,ground,
+0 0 0 0 0 0 0 1 0
+0 0 0 0 1 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 1 0 0
+0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

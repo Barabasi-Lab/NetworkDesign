@@ -1,0 +1,12 @@
+# Node2,Node3,Resistor10K,SubCircuitElementLTC1444,VoltageSource5,VoltageSourcePULSE(0 3.3 0 5m 5m 0 10m),ground,
+0 0 0 0 1 0 0
+0 0 0 0 0 1 0
+0 0 0 1 0 0 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 1 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

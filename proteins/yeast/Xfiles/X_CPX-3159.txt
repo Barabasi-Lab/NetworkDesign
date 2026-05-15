@@ -1,0 +1,4 @@
+# SLX1,SLX4,divalent metal cation,
+0 1 0
+1 0 0
+0 0 1

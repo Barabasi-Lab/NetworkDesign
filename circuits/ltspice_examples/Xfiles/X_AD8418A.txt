@@ -1,0 +1,13 @@
+# Node1,Node2,Node3,SubCircuitElementAD8418A,VoltageSource4,VoltageSource5,VoltageSourceSINE(0 0.1 1k),ground,
+0 0 0 1 0 0 0 0
+0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0
+0 0 0 0 0 0 1 0
+0 0 1 0 0 0 0 0
+1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

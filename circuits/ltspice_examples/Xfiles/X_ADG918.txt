@@ -1,0 +1,16 @@
+# Node1,Node2,SubCircuitElementADG918,VoltageSourcePULSE({Vdd} 0 0 2n 2n 5u 10u),VoltageSourceSINE({Vdd/2} 1 10Meg),VoltageSource{Vdd},ground,
+0 0 0 0 0 1 0
+0 0 0 1 0 0 0
+0 0 0 0 1 0 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

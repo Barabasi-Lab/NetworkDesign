@@ -1,0 +1,12 @@
+# Node2,Node3,Node4,Resistor154K,Resistor1Meg,SubCircuitElementLT6703-3,VoltageSourcePWL(0 0 1 3.3),ground,
+0 0 0 0 0 0 1 0
+0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0
+0 0 0 0 1 0 0 0
+0 0 1 0 0 0 0 0
+1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

@@ -1,0 +1,18 @@
+# Node2,Resistor1K,SubCircuitElementADG1201,VoltageSource-15,VoltageSource15,VoltageSourceSINE(0 15 1k),VoltageSourcepulse(0 3.3 0 1u 1u 5m 10m),ground,
+0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0
+0 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0
+0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0
+1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

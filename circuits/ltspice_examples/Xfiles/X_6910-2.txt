@@ -1,0 +1,22 @@
+# BehavioralCapacitor1µ,Node1,Node2,SubCircuitElementLTC6910-2,VoltageSource+5,VoltageSourcePULSE(0 5 0 1u 1u 10m 20m),VoltageSourcePULSE(0 5 0 1u 1u 20m 40m),VoltageSourcePULSE(0 5 0 1u 1u 5m 10m),VoltageSourceSINE(2.5 10m 1K),ground,
+0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 0 1 0
+1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1

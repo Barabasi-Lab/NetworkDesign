@@ -1,0 +1,12 @@
+# Node1,Node2,SubCircuitElementLTC1443,VoltageSource3.3,VoltageSourcePULSE(1 1.3 0 50m 50m 0 100m),ground,
+0 0 0 1 0 0
+0 0 0 0 1 0
+0 0 1 0 0 0
+0 1 0 0 0 0
+0 1 0 0 0 0
+1 0 0 0 0 0
+0 1 0 0 0 0
+0 0 0 0 0 1
+0 0 0 0 0 1
+0 0 0 0 0 1
+0 0 0 0 0 1

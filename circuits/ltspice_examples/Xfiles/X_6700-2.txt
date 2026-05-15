@@ -1,0 +1,13 @@
+# Node2,Node3,Node4,Resistor10K,SubCircuitElementLT6700-2,VoltageSource5,VoltageSourcePULSE(0 5 0 .5m .5m 0 1m),ground,
+0 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0
+0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0
+0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0
+0 1 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

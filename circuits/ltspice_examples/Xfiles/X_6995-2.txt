@@ -1,0 +1,13 @@
+# Node2,Node3,Node4,Resistor1000K,Resistor178K,Resistor523K,SubCircuitElementLTC6995-2,VoltageSourcePULSE(0 5 5 10 10 100 200 2),ground,
+0 0 0 1 0 0 0 0 0
+0 0 0 0 0 1 0 0 0
+0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 1 0 0
+0 0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

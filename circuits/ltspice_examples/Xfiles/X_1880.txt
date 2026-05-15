@@ -1,0 +1,16 @@
+# Node2,Node3,Resistor100K,Resistor1Meg,SubCircuitElementLT1880,VoltageSource-1.5,VoltageSource1.5,VoltageSourceSINE(0 13.5 1K),ground,
+0 0 0 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 1 0
+0 0 0 0 1 0 0 0 0
+1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

@@ -1,0 +1,6 @@
+# CBF5,GAR1,NHP2,NOP10,h/aca box small nucleolar rna,
+0 0 0 1 0
+1 0 0 0 0
+0 1 0 0 0
+0 0 1 0 0
+0 0 0 0 1

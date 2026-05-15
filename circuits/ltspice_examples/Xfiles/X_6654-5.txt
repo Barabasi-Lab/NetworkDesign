@@ -1,0 +1,15 @@
+# BehavioralCapacitor1µ,Node1,Node2,SubCircuitElementLT6654-5,VoltageSource6,VoltageSourcePULSE(0 1 100u 10n 10n 200u 10m),VoltageSourcePULSE(0 1 600u 10n 10n 200u 10m),ground,
+0 0 0 0 1 0 0 0
+1 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0
+0 0 0 0 0 1 0 0
+0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

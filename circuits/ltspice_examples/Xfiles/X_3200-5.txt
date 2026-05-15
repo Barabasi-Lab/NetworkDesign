@@ -1,0 +1,14 @@
+# BehavioralCapacitor1µ,Node2,Node3,Resistor50,SubCircuitElementLTC3200-5,VoltageSource3,ground,
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 0 1 0 0 0
+0 0 0 0 0 1 0
+0 0 0 0 1 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 0 1 0 0 0 0
+0 0 1 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

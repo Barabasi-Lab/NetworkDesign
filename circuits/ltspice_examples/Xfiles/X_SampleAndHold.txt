@@ -1,0 +1,9 @@
+# Node1,Node3,VoltageSourcePULSE(0 1 0 1u 1u 50u 100u),VoltageSourceSINE(0 1 300),XSpiceElement0,ground,
+0 0 0 0 1 0
+0 0 0 0 1 0
+0 0 0 1 0 0
+0 0 1 0 0 0
+0 1 0 0 0 0
+1 0 0 0 0 0
+0 0 0 0 0 1
+0 0 0 0 0 1

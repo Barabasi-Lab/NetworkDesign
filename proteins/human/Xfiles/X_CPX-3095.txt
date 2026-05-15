@@ -1,0 +1,6 @@
+# PKLR,beta-d-fructofuranose 1,6-bisphosphate,
+0 1
+1 0
+1 0
+1 0
+1 0

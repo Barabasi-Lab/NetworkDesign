@@ -1,0 +1,7 @@
+# Node2,SubCircuitElementLTC1798,VoltageSourcePWL(0 0 1 10),ground,
+0 1 0 0
+0 0 1 0
+1 0 0 0
+1 0 0 0
+0 0 0 1
+0 0 0 1

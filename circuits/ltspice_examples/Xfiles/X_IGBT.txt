@@ -1,0 +1,9 @@
+# MesfetNIGBT,Node2,VoltageSource0,ground,
+1 0 0 0
+0 0 1 0
+0 0 1 0
+0 1 0 0
+0 1 0 0
+0 0 0 1
+0 0 0 1
+0 0 0 1

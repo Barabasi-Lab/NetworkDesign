@@ -1,0 +1,15 @@
+# BehavioralCapacitor.1p,CurrentSourceSINE(0 1n 1K),Node2,Node3,Node4,Resistor1G,SubCircuitElementAD549,VoltageSource-15,VoltageSource15,ground,
+0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0 0 0
+0 1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1

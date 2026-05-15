@@ -1,0 +1,11 @@
+# BehavioralCapacitor2µ,CurrentSourcePULSE(0 10m 1.5m 10n 10n 2m 200m),Node3,SubCircuitElementLT1461-2.5,VoltageSource5,ground,
+0 0 0 0 1 0
+0 1 0 0 0 0
+1 0 0 0 0 0
+0 0 0 1 0 0
+0 0 1 0 0 0
+0 0 1 0 0 0
+0 0 0 0 0 1
+0 0 0 0 0 1
+0 0 0 0 0 1
+0 0 0 0 0 1

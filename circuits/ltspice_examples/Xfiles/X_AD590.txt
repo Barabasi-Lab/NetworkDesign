@@ -1,0 +1,6 @@
+# Node2,SubCircuitElementAD590,VoltageSource0,ground,
+0 0 1 0
+0 1 0 0
+1 0 0 0
+0 0 0 1
+0 0 0 1

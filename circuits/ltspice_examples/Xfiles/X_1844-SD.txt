@@ -1,0 +1,13 @@
+# CurrentSource{iload} load,Node3,Resistor100K,Resistor164K,SubCircuitElementLTC1844-SD,VoltageSource5,ground,
+0 0 1 0 0 0 0
+0 0 0 1 0 0 0
+0 0 0 0 0 1 0
+1 0 0 0 0 0 0
+0 0 0 0 1 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

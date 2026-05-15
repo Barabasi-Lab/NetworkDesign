@@ -1,0 +1,11 @@
+# Node1,Node2,Node3,SubCircuitElementADP3654,VoltageSource5,VoltageSourcePULSE(0 2 0 1n 1n 5u 10u),ground,
+0 0 0 0 1 0 0
+0 0 0 0 0 1 0
+0 0 0 1 0 0 0
+0 1 0 0 0 0 0
+0 0 1 0 0 0 0
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

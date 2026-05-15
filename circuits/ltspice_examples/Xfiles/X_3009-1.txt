@@ -1,0 +1,12 @@
+# BehavioralCapacitor1µ,Node1,Node3,Resistor180,SubCircuitElementLT3009-1.8,VoltageSourcePWL(0 0 1 10),ground,
+0 0 0 0 0 1 0
+1 0 0 0 0 0 0
+0 0 0 1 0 0 0
+0 0 0 0 1 0 0
+0 0 1 0 0 0 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

@@ -1,0 +1,16 @@
+# Node2,Node3,Resistor2K,SubCircuitElementAD8038,VoltageSource-5,VoltageSource5,VoltageSourcePULSE(-1 1 20n 10n 10n 90n 200n 10),ground,
+0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0
+0 0 0 0 0 0 1 0
+0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0
+0 1 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

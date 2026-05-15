@@ -1,0 +1,17 @@
+# BehavioralCapacitor3p,BehavioralCapacitor6p,CurrentSourcePULSE(0 200u 1u 1p 1p 2u 3u 2),Node2,Node3,Node6,Resistor2G,Resistor49.9K,SubCircuitElementADA4625-2,VoltageSource15,ground,
+0 0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 0 1 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

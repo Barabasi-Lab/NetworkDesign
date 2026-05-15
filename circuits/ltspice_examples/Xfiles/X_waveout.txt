@@ -1,0 +1,13 @@
+# BehavioralSourcev=2*V(a)*V(b)*V(c),Node1,VoltageSourcePWL(0 0 10m 0 11m 1 440m 1 480m 0),VoltageSourceSIN(0 1 455),VoltageSourceSINE(0 .4 20 10m),ground,
+0 0 0 0 1 0
+0 0 0 1 0 0
+1 0 0 0 0 0
+0 0 1 0 0 0
+0 1 0 0 0 0
+0 1 0 0 0 0
+0 1 0 0 0 0
+0 1 0 0 0 0
+0 0 0 0 0 1
+0 0 0 0 0 1
+0 0 0 0 0 1
+0 0 0 0 0 1

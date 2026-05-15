@@ -1,0 +1,10 @@
+# SDHA,SDHB,SDHC,SDHD,di-mu-sulfido-diiron,fad(3-),heme b,tetra-mu3-sulfido-tetrairon,tri-mu-sulfido-mu3-sulfido-triiron,
+0 1 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 1 0 0 0 0

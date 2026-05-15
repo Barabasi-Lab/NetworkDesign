@@ -1,0 +1,15 @@
+# BehavioralCapacitor150f,BehavioralCapacitor700f,CurrentSource0 AC 1,Node2,Node3,Node5,Resistor20K,SubCircuitElementLTC6268,VoltageSource-2.5,VoltageSource2.5,ground,
+0 0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

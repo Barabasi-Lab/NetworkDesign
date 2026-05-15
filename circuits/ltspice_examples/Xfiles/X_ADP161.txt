@@ -1,0 +1,18 @@
+# BehavioralCapacitor1µ,Node2,Node3,Node4,Resistor100K,Resistor230K,Resistor330,SubCircuitElementADP16xad,VoltageSource5,VoltageSourcePULSE(0 5 100u 50n 50n 2.5m),ground,
+0 0 0 0 0 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

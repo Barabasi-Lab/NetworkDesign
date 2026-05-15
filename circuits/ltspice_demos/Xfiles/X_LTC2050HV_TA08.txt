@@ -1,0 +1,18 @@
+# BehavioralCapacitor.1µ,CurrentSourceSINE(0 1.5 5 1m),Node3,Node4,Resistor10,Resistor10K,Resistor3m,SubCircuitElementLTC2050,VoltageSource-5,VoltageSource5,ground,
+0 0 0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 0 0 1 0
+0 0 0 0 0 1 0 0 0 0 0
+0 0 0 0 0 0 0 1 0 0 0
+0 0 0 0 0 0 0 0 1 0 0
+1 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 0 1

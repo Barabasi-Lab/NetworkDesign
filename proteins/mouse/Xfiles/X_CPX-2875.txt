@@ -1,0 +1,4 @@
+# Rnaseh2a,Rnaseh2b,Rnaseh2c,
+0 0 1
+1 0 0
+0 1 0

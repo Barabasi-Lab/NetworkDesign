@@ -1,0 +1,12 @@
+# Node2,SubCircuitElementLT6003,VoltageSource-2,VoltageSource2,VoltageSourcePULSE(-1 1 0 1u 1u 100m 200m),ground,
+0 0 0 1 0 0
+0 0 1 0 0 0
+0 0 0 0 1 0
+0 1 0 0 0 0
+1 0 0 0 0 0
+1 0 0 0 0 0
+1 0 0 0 0 0
+1 0 0 0 0 0
+0 0 0 0 0 1
+0 0 0 0 0 1
+0 0 0 0 0 1

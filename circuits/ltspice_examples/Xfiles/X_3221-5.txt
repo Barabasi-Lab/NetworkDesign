@@ -1,0 +1,14 @@
+# BehavioralCapacitor1µ,BehavioralCapacitor4.7µ,Node2,Node3,Resistor83,SubCircuitElementLTC3221-5,VoltageSource3,ground,
+1 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0
+0 1 0 0 0 0 0 0
+0 0 0 0 1 0 0 0
+0 0 0 0 0 1 0 0
+0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0
+0 0 0 1 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

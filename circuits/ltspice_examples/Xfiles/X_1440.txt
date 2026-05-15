@@ -1,0 +1,13 @@
+# Node1,Node3,Resistor1.13Meg,Resistor1.65Meg,SubCircuitElementLTC1440,VoltageSourcePWL(0 0 1m 3.3),ground,
+0 0 0 0 0 1 0
+0 0 0 0 1 0 0
+0 0 1 0 0 0 0
+0 0 0 1 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

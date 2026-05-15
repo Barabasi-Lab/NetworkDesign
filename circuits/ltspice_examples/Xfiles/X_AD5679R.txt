@@ -1,0 +1,16 @@
+# BehavioralCapacitor10n,Node1,Node2,Resistor1k,SubCircuitElementGain=2,VoltageSource5.5,VoltageSourcePWL(0 0 10u 0 +1u 1.875),ground,
+0 0 0 1 0 0 0 0
+1 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0
+0 0 0 0 0 1 0 0
+0 0 0 0 1 0 0 0
+0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

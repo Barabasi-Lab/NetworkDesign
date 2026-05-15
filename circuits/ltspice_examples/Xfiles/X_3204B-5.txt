@@ -1,0 +1,14 @@
+# BehavioralCapacitor2.2µ,Node2,Node3,Resistor100,SubCircuitElementLTC3204B-5,VoltageSource3.6,ground,
+1 0 0 0 0 0 0
+1 0 0 0 0 0 0
+0 0 0 1 0 0 0
+0 0 0 0 0 1 0
+0 0 0 0 1 0 0
+0 1 0 0 0 0 0
+0 1 0 0 0 0 0
+0 0 1 0 0 0 0
+0 0 1 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

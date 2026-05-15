@@ -1,0 +1,4 @@
+# RANBP2,RANGAP1,UBE2I,
+0 1 0
+0 0 1
+1 0 0

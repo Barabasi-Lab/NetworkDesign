@@ -1,0 +1,17 @@
+# BehavioralCapacitor.01µ,Node1,Node2,SubCircuitElementLTC1100,VoltageSource-5,VoltageSource5,VoltageSourceSINE(0 10m 10),ground,
+0 0 0 0 0 1 0 0
+0 0 0 0 0 0 1 0
+1 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1

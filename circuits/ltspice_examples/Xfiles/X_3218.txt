@@ -1,0 +1,18 @@
+# BehavioralCapacitor2.2µ,BehavioralCapacitor4.7µ,DiodeAOT-2015,Node2,Node3,Node4,Resistor10.2K,SubCircuitElementLTC3218,VoltageSource3.2,ground,
+0 0 0 0 0 0 0 1 0 0
+1 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1 0
+0 1 0 0 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 1 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 1 0 0 0 0
+0 0 0 0 1 0 0 0 0 0
+0 0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 0 1

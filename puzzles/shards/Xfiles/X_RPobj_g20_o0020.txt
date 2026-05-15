@@ -1,0 +1,6 @@
+# RPf_00161_intact_mesh.png,RPf_00163_intact_mesh.png,RPf_00160_intact_mesh.png,RPf_00159_intact_mesh.png,RPf_00162_intact_mesh.png,
+1 0 0 0 0
+0 1 0 0 0
+0 0 1 0 0
+0 0 0 1 0
+0 0 0 0 1

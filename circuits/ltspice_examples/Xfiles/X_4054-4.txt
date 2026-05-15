@@ -1,0 +1,16 @@
+# BehavioralCapacitor1500m,DiodeNSCW100,Node2,Node3,Resistor1.5K,Resistor330,SubCircuitElementLTC4054-4.2,VoltageSourcePWL(0 0 20u 5),ground,
+1 0 0 0 0 0 0 0 0
+0 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 1 0 0
+0 0 0 0 0 1 0 0 0
+0 1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1 0
+0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 1 0 0 0 0 0
+0 0 1 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 0 1

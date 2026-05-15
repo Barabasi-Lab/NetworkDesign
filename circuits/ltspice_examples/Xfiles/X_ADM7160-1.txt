@@ -1,0 +1,12 @@
+# BehavioralCapacitor1µ,Node1,Node3,Resistor18,SubCircuitElementT=800K,VoltageSource5,ground,
+0 0 0 0 0 1 0
+0 0 0 1 0 0 0
+0 0 0 0 1 0 0
+1 0 0 0 0 0 0
+0 0 1 0 0 0 0
+0 0 1 0 0 0 0
+0 1 0 0 0 0 0
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1
+0 0 0 0 0 0 1

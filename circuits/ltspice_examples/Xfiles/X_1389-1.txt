@@ -1,0 +1,8 @@
+# Node2,Resistor4.7Meg,SubCircuitElementLT1389-1.25,VoltageSourcePULSE(0 5 1.5m 10n 10n 4m 2),ground,
+0 0 0 1 0
+0 1 0 0 0
+0 0 1 0 0
+1 0 0 0 0
+1 0 0 0 0
+0 0 0 0 1
+0 0 0 0 1

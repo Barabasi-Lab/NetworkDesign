@@ -1,0 +1,8 @@
+# Diodex,Node2,Resistor1,VoltageSourcePULSE(10 -10 .5u 10n 10n 20u 40u),ground,
+0 0 0 1 0
+1 0 0 0 0
+0 0 1 0 0
+0 1 0 0 0
+0 1 0 0 0
+0 0 0 0 1
+0 0 0 0 1

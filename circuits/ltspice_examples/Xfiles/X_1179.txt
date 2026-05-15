@@ -1,0 +1,14 @@
+# Node1,Node2,Node3,Resistor10K,SubCircuitElementLT1178,VoltageSource5,VoltageSourceSINE(1.25 .1 1K),ground,
+0 0 0 0 0 1 0 0
+0 0 0 1 0 0 0 0
+0 0 0 1 0 0 0 0
+0 0 0 0 0 0 1 0
+0 0 0 0 1 0 0 0
+0 1 0 0 0 0 0 0
+0 1 0 0 0 0 0 0
+0 0 1 0 0 0 0 0
+0 1 0 0 0 0 0 0
+1 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
+0 0 0 0 0 0 0 1
