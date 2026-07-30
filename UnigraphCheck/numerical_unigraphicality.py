@@ -266,9 +266,13 @@ if __name__ == '__main__':
 
     # Load types
     X = np.loadtxt(args.types, dtype=float).astype(int)
+    if X.ndim == 1:
+        X = X.reshape(-1, 1)
 
     # Load edges
     edges = np.loadtxt(args.edges, dtype=int)
+    if edges.ndim == 1:
+        edges = edges.reshape(-1, 2)
     g = nx.Graph()
     g.add_nodes_from(np.arange(X.shape[0]))
     g.add_edges_from(edges)
@@ -277,6 +281,7 @@ if __name__ == '__main__':
     # Load or extract binding matrix
     if args.binding is not None:
         O = np.loadtxt(args.binding, dtype=float).astype(int)
+        O = np.atleast_2d(O)
     else:
         O = extract_O(g, X)
 
