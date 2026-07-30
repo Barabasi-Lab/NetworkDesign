@@ -13,6 +13,8 @@ matrix), the tool reports one of:
 - **unknown** — the degree-sequence pruning is inconclusive at this specificity
   and numerical methods are required.
 
+In the case where numerical tools are required, the file ***numerical_unigraphicality.py*** can be used, which implements linear programming to determine unigraphicality. Additionally, the numerical tool can handle cases where not all nodes are at capacity.
+
 > **Status:** research code accompanying the paper below. See [Citation](#citation).
 
 ## How it works
@@ -43,11 +45,14 @@ The check uses two regimes, selected automatically from the design set's
 - [NumPy](https://numpy.org/) and [NetworkX](https://networkx.org/)
 - [pynauty](https://pynauty.readthedocs.io/), which wraps the C library
   [`nauty`](https://pallini.di.uniroma1.it/)
+- [scipy](https://scipy.org)
 
 ## Usage
 
 ```bash
 python unigraphicality.py --edges edges.txt --types X.txt [--binding O.txt]
+
+python numerical_unigraphicality.py --edges edges.txt --types X.txt [--binding O.txt] [--capacity c.txt]
 ```
 
 ## Input formats
@@ -60,17 +65,20 @@ All inputs are plain whitespace-separated integer text files
 | `edges` | `(E, 2)` | One undirected edge per row, as a pair of 0-based vertex indices. |
 | `X` (types) | `(N, M)` | One-hot type matrix: row `i` is the type of vertex `i`; exactly one `1` per row across `M` types. |
 | `O` (binding, optional) | `(M, M)` | `O[i, j]` = number of type-`j` neighbours a type-`i` vertex may bind. Inferred from the graph when omitted. |
+| `c` (capacity, optional) | `(N, 1)` | `c[i]` = capacity of vertex type `i` |
 
 **Requirements / assumptions:**
 
-- Every vertex of a given type must have the same degree (the design must be
-  "at capacity"); otherwise the tool raises an error.
+- Every vertex of a given type must have the same degree when using the standard tool (the design must be
+  "at capacity"); otherwise the tool raises an error. Vertices of the same type need not have the same degree when using the numerical tool.
 - Vertex indices in `edges` must lie in `[0, N-1]`.
 
 ## Output
 
-Prints a sentence reporting the specificity `psi` and whether the graph is
+`unigraphicality.py` - Prints a sentence reporting the specificity `psi` and whether the graph is
 unigraphical, not unigraphical, or requires numerical methods.
+
+`numerical_unigraphicality.py` - Prints a sentence reporting whether the system is unigraphical.
 
 ## Citation
 

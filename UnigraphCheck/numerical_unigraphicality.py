@@ -288,4 +288,4 @@ if __name__ == '__main__':
 
     # Check self-assembly
     can_self_assemble = self_assembly(X, O, capacity)
-    print(f"Can the network self-assemble? {'Yes' if can_self_assemble else 'No'}")
+    print(f"{'True - The system is unigraphical.' if can_self_assemble else 'False - The system is not unigraphical.'}")
