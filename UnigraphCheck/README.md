@@ -15,8 +15,6 @@ matrix), the tool reports one of:
 
 In the case where numerical tools are required, the file ***numerical_unigraphicality.py*** can be used, which implements linear programming to determine unigraphicality. Additionally, the numerical tool can handle cases where not all nodes are at capacity.
 
-> **Status:** research code accompanying the paper below. See [Citation](#citation).
-
 ## How it works
 
 In the language of the paper, a system is described by a **design set**
@@ -38,6 +36,8 @@ The check uses two regimes, selected automatically from the design set's
   given in (Borri, A., Calamoneri, T., & Petreschi, R. (2011)) together with a
   type-swap isomorphism check. For intermediate specificity the
   unigraphicality check is not a sufficient condition, so the result may be `unknown`.
+  In this case, one can turn to the "numerical_unigraphicality.py" code, which can handle 
+  any network. 
 
 ## Requirements
 
@@ -92,7 +92,6 @@ If you use this code, please cite:
   title   = {Design Principles for Reproducible Networks},
   author  = {van der Kolk, Jasper and Glover, Cory and Barab{\'a}si, Albert-L{\'a}szl{\'o}},
   year    = {2026}
-  % TODO: add journal / DOI / arXiv once available
 }
 ```
 
@@ -105,8 +104,3 @@ The unigraphicality algorithm and its implementation were written by the
 authors. Anthropic's Claude Code was used only for the final tidying of this
 release — renaming, docstrings, input validation, the command-line wrapper, and
 the packaging/documentation files — without changing the underlying method.
-
-## License
-
-See [LICENSE](LICENSE). **TODO:** a license has not yet been chosen; one must be
-added before public release.
