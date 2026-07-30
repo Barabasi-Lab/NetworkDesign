@@ -95,9 +95,6 @@ If you use this code, please cite:
 }
 ```
 
-Data and the full codebase are available at
-<https://github.com/Barabasi-Lab/NetworkDesign>.
-
 ## Note on preparation
 
 The unigraphicality algorithm and its implementation were written by the
