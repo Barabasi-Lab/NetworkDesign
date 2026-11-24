@@ -687,11 +687,19 @@ def check_unigraphicality(g, O, n, c, psi):
         return Result.NO
 
     d, m = get_dm(g)
-    if Unigraphs(d, m).pruning():
+    if not Unigraphs(d, m).pruning():
+        # Degree sequence not unigraphical: decisive only without binding rules.
+        return Result.NO if psi == 0 else Result.UNKNOWN
+
+    if psi == 0:
         return Result.YES
-    # For fully non-specific designs (psi == 0) the pruning result is decisive;
-    # for intermediate specificity it is only a necessary condition.
-    return Result.NO if psi == 0 else Result.UNKNOWN
+
+    # Semi-specific: the O-respecting swap check above is only necessary.
+    # Check the non-specific relaxation (ignore O), which is sufficient.
+    O_relaxed = np.repeat(c[:, None], c.size, axis=1)
+    if check_possible_swaps(g, O_relaxed, c):
+        return Result.YES
+    return Result.UNKNOWN
 
 
 def load_g(edges, X):
@@ -766,7 +774,7 @@ def run(edges, X, O=None):
     # partner up to capacity; anything else is semi-specific (route 0.5).
     if np.all(row_O == C_array):
         route = 1
-    elif np.all(O_array[:, 0] == C_array):
+    elif np.all(O_array == C_array[:,None]):
         route = 0
     else:
         route = 0.5
