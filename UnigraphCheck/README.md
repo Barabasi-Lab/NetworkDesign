@@ -32,12 +32,16 @@ The check uses two regimes, selected automatically from the design set's
   decomposition* of the "O-graph": each regular/biregular sub-block must itself
   be a unigraph, and the O-graph must decompose into a forest of orientable
   arborescences.
-- **Lower specificity** — decided via the unigraphicality test for simple graphs
-  given in (Borri, A., Calamoneri, T., & Petreschi, R. (2011)) together with a
-  type-swap isomorphism check. For intermediate specificity the
-  unigraphicality check is not a sufficient condition, so the result may be `unknown`.
-  In this case, one can turn to the "numerical_unigraphicality.py" code, which can handle 
-  any network. 
+- **Non-specific (`psi == 0`)** — decided exactly. The degree sequence must be
+  a unigraph (Borri, A., Calamoneri, T., & Petreschi, R. (2011)), and every swap
+  of two same-degree vertices must yield a labelling equivalent to the original
+  under some automorphism.
+- **Semi-specific (`0 < psi < 1`)** — two tests are combined. The swap test,
+  restricted to swaps that respect the binding matrix `O`, is a *necessary*
+  condition: if it fails, the result is `not unigraphical`. The non-specific
+  relaxation (ignoring `O`) is a *sufficient* condition: if it passes, the result
+  is `unigraphical`. Otherwise the result is `unknown`, and one can turn to
+  `numerical_unigraphicality.py`, which can handle any network.
 
 ## Requirements
 
@@ -65,7 +69,7 @@ All inputs are plain whitespace-separated integer text files
 | `edges` | `(E, 2)` | One undirected edge per row, as a pair of 0-based vertex indices. |
 | `X` (types) | `(N, M)` | One-hot type matrix: row `i` is the type of vertex `i`; exactly one `1` per row across `M` types. |
 | `O` (binding, optional) | `(M, M)` | `O[i, j]` = number of type-`j` neighbours a type-`i` vertex may bind. Inferred from the graph when omitted. |
-| `c` (capacity, optional) | `(N, 1)` | `c[i]` = capacity of vertex type `i` |
+| `C` (capacity, optional) | `(M, )` | `C[i]` = capacity of vertex type `i` |
 
 **Requirements / assumptions:**
 
@@ -98,6 +102,6 @@ If you use this code, please cite:
 ## Note on preparation
 
 The unigraphicality algorithm and its implementation were written by the
-authors. Anthropic's Claude Code was used only for the final tidying of this
-release — renaming, docstrings, input validation, the command-line wrapper, and
-the packaging/documentation files — without changing the underlying method.
+authors. Anthropic's Claude was used for the final tidying of this release
+(renaming, docstrings, input validation, the command-line wrapper, and the
+packaging/documentation files) and to help identify and fix errors in the code.
