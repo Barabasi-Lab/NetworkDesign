@@ -535,8 +535,11 @@ def nx_to_pn(G):
     """Convert a labelled NetworkX graph to a coloured pynauty graph."""
     types = nx.get_node_attributes(G, "label")
     unique_types = np.unique(list(types.values()))
-    vertex_coloring = [set(np.where(np.array(list(types.values())) == t)[0].tolist()) for t in unique_types]
-    adjacency_dict = {i: list(G.neighbors(i)) for i in G}
+    # pynauty needs vertices 0..n-1; map node ids to positions so that the
+    # colouring and the adjacency refer to the same vertices
+    idx = {v: i for i, v in enumerate(G.nodes())}
+    vertex_coloring = [{idx[v] for v in G if types[v] == t} for t in unique_types]
+    adjacency_dict = {idx[v]: [idx[u] for u in G.neighbors(v)] for v in G}
 
     return pn.Graph(
         number_of_vertices=G.number_of_nodes(),

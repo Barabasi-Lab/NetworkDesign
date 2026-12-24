@@ -114,6 +114,7 @@ def find_optimal_edge_count(X, O, capacity, old_sol=None, initial_graph=None, so
     # Solve the linear programming problem
     res = milp(c=c, constraints=constraints, integrality=integrality, bounds=(0,1), options={'disp':disp, 'time_limit': 120})
     if res.success:
+        res.x = np.round(res.x)   # solver values such as 0.9999999 must count as 1
         if solution:
             if ret_edges:
                 added_edges = []
@@ -121,7 +122,7 @@ def find_optimal_edge_count(X, O, capacity, old_sol=None, initial_graph=None, so
                     for j in range(i+1, len(nodes)):
                         added_edges.append((nodes[i], nodes[j]))
                 added_edges = np.array([e for e in added_edges if e not in initial_graph.edges()])
-                return res.x, added_edges[res.x.astype(int) == 1,:]
+                return res.x, added_edges[np.round(res.x).astype(int) == 1,:]
             return res.x
         else:
             if ret_edges:
@@ -130,8 +131,8 @@ def find_optimal_edge_count(X, O, capacity, old_sol=None, initial_graph=None, so
                     for j in range(i+1, len(nodes)):
                         added_edges.append((nodes[i], nodes[j]))
                 added_edges = np.array([e for e in added_edges if e not in initial_graph.edges()])
-                return -int(res.fun), added_edges[res.x.astype(int) == 1,:]
-            return -int(res.fun)
+                return -int(round(res.fun)), added_edges[np.round(res.x).astype(int) == 1,:]
+            return -int(round(res.fun))
     else:
         if solution:
             if ret_edges:
